@@ -1,0 +1,8 @@
+{
+  "description": "小店日销账本库存补货排班工资熟客",
+  "entry": "client/dist/index.html",
+  "name": "小店经营台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "shop-manager"
+}

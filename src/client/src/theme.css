@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+  --text-4xl: 36px; --text-4xl--line-height: 40px;
+  --text-5xl: 48px; --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef2ee;
+  --surface: #ffffff;
+  --surface2: #e3ebe3;
+  --text: #17302a;
+  --dim: #61756c;
+  --border: #d3ddd3;
+  --accent: #14332e;
+  --on-accent: #f2f7f2;
+  --red: #d6452b;
+  --amber: #b45309;
+  --green: #15803d;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1714;
+    --surface: #16241f;
+    --surface2: #1e3029;
+    --text: #e6f0e9;
+    --dim: #93a89c;
+    --border: #2a4036;
+    --accent: #7fc8a9;
+    --on-accent: #0d241c;
+    --red: #f0775c;
+    --amber: #f0b35e;
+    --green: #6fd598;
+  }
+}
+
+body { font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+.font-display { font-family: "Songti SC", "STSong", "SimSun", serif; }
+.num { font-variant-numeric: tabular-nums; }
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}

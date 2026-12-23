@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "小店经营台",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "小店账本",
+    "库存补货",
+    "排班工资",
+    "熟客管理"
+  ],
+  "summary": "日销账本、库存补货、排班工资与熟客管理",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
